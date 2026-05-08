@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module tests_ex6</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title">tests_ex6</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:c%3A%5Cusers%5Cmpareja%5Cpycharmprojects%5Ceac6_pareja_n%5Ctests%5Ctests_ex6.py">c:\users\mpareja\pycharmprojects\eac6_pareja_n\tests\tests_ex6.py</a></td></tr></table>
+    <p><span class="code">Tests&nbsp;unitaris&nbsp;per&nbsp;a&nbsp;l'Exercici&nbsp;6&nbsp;(ex6.py).<br>
+&nbsp;<br>
+Cobreixen&nbsp;la&nbsp;funció&nbsp;fun_total_goals&nbsp;segons&nbsp;el&nbsp;que&nbsp;demana&nbsp;l'Ex11.</span></p>
+<p>
+<table class="section">
+<tr class="decor pkg-content-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Modules</strong></td></tr>
+    
+<tr><td class="decor pkg-content-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><table><tr><td class="multicolumn"><a href="os.html">os</a><br>
+</td><td class="multicolumn"><a href="pandas.html">pandas</a><br>
+</td><td class="multicolumn"><a href="pytest.html">pytest</a><br>
+</td><td class="multicolumn"><a href="sys.html">sys</a><br>
+</td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor index-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Classes</strong></td></tr>
+    
+<tr><td class="decor index-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl>
+<dt class="heading-text"><a href="builtins.html#object">builtins.object</a>
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="tests_ex6.html#TestFunTotalGoals">TestFunTotalGoals</a>
+</dt></dl>
+</dd>
+</dl>
+ <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="TestFunTotalGoals">class <strong>TestFunTotalGoals</strong></a>(<a href="builtins.html#object">builtins.object</a>)</td></tr>
+    
+<tr><td class="decor title-decor"><span class="code">&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn">Methods defined here:<br>
+<dl><dt><a name="TestFunTotalGoals-test_all_zero_goals"><strong>test_all_zero_goals</strong></a>(self)</dt><dd><span class="code">Si&nbsp;tots&nbsp;els&nbsp;gols&nbsp;són&nbsp;0,&nbsp;el&nbsp;resultat&nbsp;ha&nbsp;de&nbsp;ser&nbsp;(0,&nbsp;0,&nbsp;0).</span></dd></dl>
+
+<dl><dt><a name="TestFunTotalGoals-test_correct_away_goals"><strong>test_correct_away_goals</strong></a>(self, sample_data)</dt><dd><span class="code">Els&nbsp;gols&nbsp;visitants&nbsp;han&nbsp;de&nbsp;ser&nbsp;la&nbsp;suma&nbsp;de&nbsp;FTAG.</span></dd></dl>
+
+<dl><dt><a name="TestFunTotalGoals-test_correct_home_goals"><strong>test_correct_home_goals</strong></a>(self, sample_data)</dt><dd><span class="code">Els&nbsp;gols&nbsp;locals&nbsp;han&nbsp;de&nbsp;ser&nbsp;la&nbsp;suma&nbsp;de&nbsp;FTHG.</span></dd></dl>
+
+<dl><dt><a name="TestFunTotalGoals-test_correct_total_goals"><strong>test_correct_total_goals</strong></a>(self, sample_data)</dt><dd><span class="code">El&nbsp;total&nbsp;de&nbsp;gols&nbsp;ha&nbsp;de&nbsp;ser&nbsp;11.</span></dd></dl>
+
+<dl><dt><a name="TestFunTotalGoals-test_empty_dataframe_returns_zeros"><strong>test_empty_dataframe_returns_zeros</strong></a>(self)</dt><dd><span class="code">Un&nbsp;DataFrame&nbsp;buit&nbsp;ha&nbsp;de&nbsp;retornar&nbsp;(0,&nbsp;0,&nbsp;0).</span></dd></dl>
+
+<dl><dt><a name="TestFunTotalGoals-test_missing_ftag_raises"><strong>test_missing_ftag_raises</strong></a>(self, sample_data)</dt><dd><span class="code">Ha&nbsp;de&nbsp;llançar&nbsp;ValueError&nbsp;si&nbsp;falta&nbsp;la&nbsp;columna&nbsp;FTAG.</span></dd></dl>
+
+<dl><dt><a name="TestFunTotalGoals-test_missing_fthg_raises"><strong>test_missing_fthg_raises</strong></a>(self, sample_data)</dt><dd><span class="code">Ha&nbsp;de&nbsp;llançar&nbsp;ValueError&nbsp;si&nbsp;falta&nbsp;la&nbsp;columna&nbsp;FTHG.</span></dd></dl>
+
+<dl><dt><a name="TestFunTotalGoals-test_returns_tuple_of_three_ints"><strong>test_returns_tuple_of_three_ints</strong></a>(self, sample_data)</dt><dd><span class="code">Ha&nbsp;de&nbsp;retornar&nbsp;una&nbsp;tupla&nbsp;de&nbsp;tres&nbsp;enters.</span></dd></dl>
+
+<dl><dt><a name="TestFunTotalGoals-test_total_is_sum_of_home_and_away"><strong>test_total_is_sum_of_home_and_away</strong></a>(self, sample_data)</dt><dd><span class="code">El&nbsp;total&nbsp;ha&nbsp;de&nbsp;ser&nbsp;la&nbsp;suma&nbsp;dels&nbsp;gols&nbsp;locals&nbsp;i&nbsp;visitants.</span></dd></dl>
+
+<hr>
+Data descriptors defined here:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">dictionary&nbsp;for&nbsp;instance&nbsp;variables</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+</td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor functions-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Functions</strong></td></tr>
+    
+<tr><td class="decor functions-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt><a name="-data_with_nulls"><strong>data_with_nulls</strong></a>() -&gt; pd.DataFrame</dt><dd><span class="code">DataFrame&nbsp;amb&nbsp;valors&nbsp;nuls.</span></dd></dl>
+ <dl><dt><a name="-sample_data"><strong>sample_data</strong></a>() -&gt; pd.DataFrame</dt><dd><span class="code">DataFrame&nbsp;mínim&nbsp;vàlid&nbsp;amb&nbsp;gols&nbsp;locals&nbsp;i&nbsp;visitants.</span></dd></dl>
+</td></tr></table>
+</body></html>

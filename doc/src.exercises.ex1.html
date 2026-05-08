@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module src.exercises.ex1</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="src.html" class="white">src</a>.<a href="src.exercises.html" class="white">exercises</a>.ex1</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:c%3A%5Cusers%5Cmpareja%5Cpycharmprojects%5Ceac6_pareja_n%5Csrc%5Cexercises%5Cex1.py">c:\users\mpareja\pycharmprojects\eac6_pareja_n\src\exercises\ex1.py</a></td></tr></table>
+    <p><span class="code">Exercici&nbsp;1&nbsp;-&nbsp;Càrrega&nbsp;del&nbsp;dataset&nbsp;i&nbsp;anàlisi&nbsp;exploratori&nbsp;de&nbsp;les&nbsp;dades&nbsp;(EDA).<br>
+&nbsp;<br>
+Funcions:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;select_file:&nbsp;Obre&nbsp;un&nbsp;diàleg&nbsp;per&nbsp;seleccionar&nbsp;el&nbsp;fitxer&nbsp;CSV.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;load_and_eda:&nbsp;Carrega&nbsp;el&nbsp;dataset&nbsp;i&nbsp;fa&nbsp;una&nbsp;exploració&nbsp;inicial.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;plot_home_away_goals:&nbsp;Visualitza&nbsp;la&nbsp;distribució&nbsp;de&nbsp;gols&nbsp;locals&nbsp;i&nbsp;visitants.</span></p>
+<p>
+<table class="section">
+<tr class="decor pkg-content-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Modules</strong></td></tr>
+    
+<tr><td class="decor pkg-content-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><table><tr><td class="multicolumn"><a href="Config.html">Config</a><br>
+<a href="tkinter.filedialog.html">tkinter.filedialog</a><br>
+</td><td class="multicolumn"><a href="os.html">os</a><br>
+<a href="pandas.html">pandas</a><br>
+</td><td class="multicolumn"><a href="matplotlib.pyplot.html">matplotlib.pyplot</a><br>
+<a href="tkinter.html">tkinter</a><br>
+</td><td class="multicolumn"></td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor functions-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Functions</strong></td></tr>
+    
+<tr><td class="decor functions-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt><a name="-__annotate__"><strong>__annotate__</strong></a>(format, /)</dt><dd><span class="code">#&nbsp;---------------------------------------------------------------------------<br>
+#&nbsp;Autor:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Mario&nbsp;Pareja&nbsp;Nieto<br>
+#&nbsp;Data:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Maig&nbsp;2026<br>
+#&nbsp;Centre:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IOC&nbsp;-&nbsp;CE&nbsp;IABD&nbsp;(Intel·ligència&nbsp;Artificial&nbsp;i&nbsp;Big&nbsp;Data)<br>
+#&nbsp;Mòdul:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5073&nbsp;-&nbsp;Programació&nbsp;en&nbsp;Intel·ligència&nbsp;Artificial<br>
+#&nbsp;Unitat:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;U5&nbsp;-&nbsp;Gestió&nbsp;de&nbsp;projectes&nbsp;d'intel·ligència&nbsp;artificial<br>
+#&nbsp;---------------------------------------------------------------------------</span></dd></dl>
+ <dl><dt><a name="-load_and_eda"><strong>load_and_eda</strong></a>(file: str) -&gt; pd.DataFrame</dt><dd><span class="code">Carrega&nbsp;el&nbsp;dataset&nbsp;des&nbsp;del&nbsp;fitxer&nbsp;indicat,&nbsp;elimina&nbsp;les&nbsp;columnes<br>
+'HTHG',&nbsp;'HTAG'&nbsp;i&nbsp;'HTR',&nbsp;i&nbsp;retorna&nbsp;el&nbsp;DataFrame&nbsp;net.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;file&nbsp;(str):&nbsp;Ruta&nbsp;al&nbsp;fitxer&nbsp;CSV&nbsp;del&nbsp;dataset&nbsp;LaLiga.<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;pd.DataFrame:&nbsp;DataFrame&nbsp;net&nbsp;amb&nbsp;les&nbsp;columnes&nbsp;rellevants.<br>
+&nbsp;<br>
+Raises:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;FileNotFoundError:&nbsp;Si&nbsp;el&nbsp;fitxer&nbsp;no&nbsp;existeix.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ValueError:&nbsp;Si&nbsp;el&nbsp;fitxer&nbsp;no&nbsp;conté&nbsp;les&nbsp;columnes&nbsp;esperades.</span></dd></dl>
+ <dl><dt><a name="-plot_home_away_goals"><strong>plot_home_away_goals</strong></a>(data: pd.DataFrame) -&gt; None</dt><dd><span class="code">Genera&nbsp;una&nbsp;figura&nbsp;amb&nbsp;dos&nbsp;boxplots&nbsp;que&nbsp;mostren&nbsp;la&nbsp;distribució<br>
+de&nbsp;gols&nbsp;marcats&nbsp;pels&nbsp;equips&nbsp;locals&nbsp;(FTHG)&nbsp;i&nbsp;visitants&nbsp;(FTAG).<br>
+&nbsp;<br>
+La&nbsp;imatge&nbsp;es&nbsp;guarda&nbsp;automàticament&nbsp;a&nbsp;img/.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;data&nbsp;(pd.DataFrame):&nbsp;DataFrame&nbsp;amb&nbsp;les&nbsp;columnes&nbsp;'FTHG'&nbsp;i&nbsp;'FTAG'.<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;None<br>
+&nbsp;<br>
+Raises:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ValueError:&nbsp;Si&nbsp;el&nbsp;DataFrame&nbsp;no&nbsp;conté&nbsp;les&nbsp;columnes&nbsp;'FTHG'&nbsp;o&nbsp;'FTAG'.</span></dd></dl>
+ <dl><dt><a name="-select_file"><strong>select_file</strong></a>() -&gt; str</dt><dd><span class="code">Obre&nbsp;una&nbsp;finestra&nbsp;de&nbsp;diàleg&nbsp;per&nbsp;seleccionar&nbsp;un&nbsp;fitxer&nbsp;CSV.<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;str:&nbsp;Ruta&nbsp;al&nbsp;fitxer&nbsp;seleccionat.<br>
+&nbsp;<br>
+Raises:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;SystemExit:&nbsp;Si&nbsp;l'usuari&nbsp;cancel·la&nbsp;la&nbsp;selecció.</span></dd></dl>
+</td></tr></table><p>
+<table class="section">
+<tr class="decor data-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Data</strong></td></tr>
+    
+<tr><td class="decor data-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><strong>__conditional_annotations__</strong> = {0}</td></tr></table>
+</body></html>

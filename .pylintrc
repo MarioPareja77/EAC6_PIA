@@ -1,0 +1,21 @@
+[MASTER]
+
+ignore=.venv,__pycache__,build,dist
+
+
+[MESSAGES CONTROL]
+
+disable=
+    missing-module-docstring,
+    missing-function-docstring,
+    missing-class-docstring,
+    invalid-name,
+    line-too-long,
+    too-many-locals,
+    too-many-arguments,
+    too-many-statements
+
+
+[FORMAT]
+
+max-line-length=120

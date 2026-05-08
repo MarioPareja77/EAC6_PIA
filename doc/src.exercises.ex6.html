@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module src.exercises.ex6</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="src.html" class="white">src</a>.<a href="src.exercises.html" class="white">exercises</a>.ex6</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:c%3A%5Cusers%5Cmpareja%5Cpycharmprojects%5Ceac6_pareja_n%5Csrc%5Cexercises%5Cex6.py">c:\users\mpareja\pycharmprojects\eac6_pareja_n\src\exercises\ex6.py</a></td></tr></table>
+    <p><span class="code">Exercici&nbsp;6&nbsp;-&nbsp;Dataframe&nbsp;resum_1995_2025&nbsp;i&nbsp;capacitat&nbsp;dels&nbsp;estadis.<br>
+&nbsp;<br>
+Funcions:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;fun_total_goals:&nbsp;Calcula&nbsp;el&nbsp;total&nbsp;de&nbsp;gols&nbsp;locals,&nbsp;visitants&nbsp;i&nbsp;totals.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;fun_total_goals_by_team:&nbsp;Calcula&nbsp;els&nbsp;gols&nbsp;per&nbsp;equip.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;fun_resum_1996_2025:&nbsp;Crea&nbsp;el&nbsp;dataframe&nbsp;resum&nbsp;combinat.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;add_stadium_capacity:&nbsp;Afegeix&nbsp;la&nbsp;capacitat&nbsp;dels&nbsp;estadis&nbsp;al&nbsp;resum.</span></p>
+<p>
+<table class="section">
+<tr class="decor pkg-content-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Modules</strong></td></tr>
+    
+<tr><td class="decor pkg-content-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><table><tr><td class="multicolumn"><a href="pandas.html">pandas</a><br>
+</td><td class="multicolumn"></td><td class="multicolumn"></td><td class="multicolumn"></td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor functions-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Functions</strong></td></tr>
+    
+<tr><td class="decor functions-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt><a name="-add_stadium_capacity"><strong>add_stadium_capacity</strong></a>(resum_1996_2025: pd.DataFrame, stadium_capacity: dict) -&gt; pd.DataFrame</dt><dd><span class="code">Afegeix&nbsp;al&nbsp;dataframe&nbsp;resum_1996_2025&nbsp;la&nbsp;capacitat&nbsp;dels&nbsp;estadis&nbsp;de&nbsp;cada&nbsp;equip.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;resum_1996_2025&nbsp;(pd.DataFrame):&nbsp;DataFrame&nbsp;resum&nbsp;amb&nbsp;columna&nbsp;'Team'.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;stadium_capacity&nbsp;(dict):&nbsp;Diccionari&nbsp;amb&nbsp;nom&nbsp;d'equip&nbsp;i&nbsp;capacitat&nbsp;de&nbsp;l'estadi.<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;pd.DataFrame:&nbsp;DataFrame&nbsp;resum&nbsp;amb&nbsp;la&nbsp;nova&nbsp;columna&nbsp;'stadium_capacity'.<br>
+&nbsp;<br>
+Raises:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ValueError:&nbsp;Si&nbsp;el&nbsp;DataFrame&nbsp;no&nbsp;conté&nbsp;la&nbsp;columna&nbsp;'Team'.</span></dd></dl>
+ <dl><dt><a name="-fun_resum_1996_2025"><strong>fun_resum_1996_2025</strong></a>(
+    total_points_by_team: pd.DataFrame,
+    home_goals_by_team: pd.DataFrame,
+    away_goals_by_team: pd.DataFrame,
+    total_goals_by_team: pd.DataFrame
+) -&gt; pd.DataFrame</dt><dd><span class="code">Crea&nbsp;el&nbsp;dataframe&nbsp;resum_1996_2025&nbsp;concatenant&nbsp;els&nbsp;4&nbsp;dataframes&nbsp;d'entrada.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;total_points_by_team&nbsp;(pd.DataFrame):&nbsp;Punts&nbsp;totals&nbsp;per&nbsp;equip.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;home_goals_by_team&nbsp;(pd.DataFrame):&nbsp;Gols&nbsp;locals&nbsp;per&nbsp;equip.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;away_goals_by_team&nbsp;(pd.DataFrame):&nbsp;Gols&nbsp;visitants&nbsp;per&nbsp;equip.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;total_goals_by_team&nbsp;(pd.DataFrame):&nbsp;Gols&nbsp;totals&nbsp;per&nbsp;equip.<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;pd.DataFrame:&nbsp;DataFrame&nbsp;resum&nbsp;amb&nbsp;totes&nbsp;les&nbsp;estadístiques&nbsp;per&nbsp;equip.</span></dd></dl>
+ <dl><dt><a name="-fun_total_goals"><strong>fun_total_goals</strong></a>(data: pd.DataFrame) -&gt; tuple[int, int, int]</dt><dd><span class="code">Calcula&nbsp;el&nbsp;total&nbsp;de&nbsp;gols&nbsp;marcats&nbsp;pels&nbsp;equips&nbsp;locals,&nbsp;visitants&nbsp;i&nbsp;el&nbsp;total.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;data&nbsp;(pd.DataFrame):&nbsp;DataFrame&nbsp;amb&nbsp;les&nbsp;columnes&nbsp;'FTHG'&nbsp;i&nbsp;'FTAG'.<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;tuple[int,&nbsp;int,&nbsp;int]:&nbsp;Tupla&nbsp;(home_goals,&nbsp;away_goals,&nbsp;total_goals).<br>
+&nbsp;<br>
+Raises:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ValueError:&nbsp;Si&nbsp;el&nbsp;DataFrame&nbsp;no&nbsp;conté&nbsp;les&nbsp;columnes&nbsp;'FTHG'&nbsp;o&nbsp;'FTAG'.</span></dd></dl>
+ <dl><dt><a name="-fun_total_goals_by_team"><strong>fun_total_goals_by_team</strong></a>(data: pd.DataFrame) -&gt; tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]</dt><dd><span class="code">Calcula&nbsp;els&nbsp;gols&nbsp;marcats&nbsp;per&nbsp;cada&nbsp;equip&nbsp;com&nbsp;a&nbsp;local,&nbsp;visitant&nbsp;i&nbsp;total.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;data&nbsp;(pd.DataFrame):&nbsp;DataFrame&nbsp;amb&nbsp;'HomeTeam',&nbsp;'AwayTeam',&nbsp;'FTHG',&nbsp;'FTAG'.<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;tuple[pd.DataFrame,&nbsp;pd.DataFrame,&nbsp;pd.DataFrame]:&nbsp;Tupla&nbsp;amb<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(home_goals_by_team,&nbsp;away_goals_by_team,&nbsp;total_goals_by_team).<br>
+&nbsp;<br>
+Raises:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ValueError:&nbsp;Si&nbsp;falten&nbsp;columnes&nbsp;necessàries&nbsp;al&nbsp;DataFrame.</span></dd></dl>
+</td></tr></table>
+</body></html>

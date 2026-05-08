@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module src.exercises.ex5</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="src.html" class="white">src</a>.<a href="src.exercises.html" class="white">exercises</a>.ex5</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:c%3A%5Cusers%5Cmpareja%5Cpycharmprojects%5Ceac6_pareja_n%5Csrc%5Cexercises%5Cex5.py">c:\users\mpareja\pycharmprojects\eac6_pareja_n\src\exercises\ex5.py</a></td></tr></table>
+    <p><span class="code">Exercici&nbsp;5&nbsp;-&nbsp;Classificació&nbsp;global&nbsp;1995-2025.<br>
+&nbsp;<br>
+Funcions:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;add_points:&nbsp;Afegeix&nbsp;columnes&nbsp;de&nbsp;punts&nbsp;per&nbsp;partit&nbsp;al&nbsp;dataset.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;fun_total_points:&nbsp;Calcula&nbsp;el&nbsp;total&nbsp;de&nbsp;punts&nbsp;per&nbsp;equip.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;guanyador_historic:&nbsp;Retorna&nbsp;l'equip&nbsp;amb&nbsp;més&nbsp;punts&nbsp;acumulats.</span></p>
+<p>
+<table class="section">
+<tr class="decor pkg-content-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Modules</strong></td></tr>
+    
+<tr><td class="decor pkg-content-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><table><tr><td class="multicolumn"><a href="pandas.html">pandas</a><br>
+</td><td class="multicolumn"></td><td class="multicolumn"></td><td class="multicolumn"></td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor functions-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Functions</strong></td></tr>
+    
+<tr><td class="decor functions-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt><a name="-add_points"><strong>add_points</strong></a>(data: pd.DataFrame) -&gt; pd.DataFrame</dt><dd><span class="code">Afegeix&nbsp;les&nbsp;columnes&nbsp;'points_home'&nbsp;i&nbsp;'points_away'&nbsp;al&nbsp;dataset,<br>
+amb&nbsp;els&nbsp;punts&nbsp;aconseguits&nbsp;per&nbsp;cada&nbsp;equip&nbsp;en&nbsp;cada&nbsp;partit&nbsp;(3,&nbsp;1&nbsp;o&nbsp;0).<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;data&nbsp;(pd.DataFrame):&nbsp;DataFrame&nbsp;amb&nbsp;la&nbsp;columna&nbsp;'FTR'.<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;pd.DataFrame:&nbsp;DataFrame&nbsp;amb&nbsp;les&nbsp;noves&nbsp;columnes&nbsp;de&nbsp;punts.<br>
+&nbsp;<br>
+Raises:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ValueError:&nbsp;Si&nbsp;el&nbsp;DataFrame&nbsp;no&nbsp;conté&nbsp;la&nbsp;columna&nbsp;'FTR'.</span></dd></dl>
+ <dl><dt><a name="-fun_total_points"><strong>fun_total_points</strong></a>(data: pd.DataFrame) -&gt; tuple[pd.Series, pd.DataFrame]</dt><dd><span class="code">Calcula&nbsp;el&nbsp;total&nbsp;de&nbsp;punts&nbsp;acumulats&nbsp;per&nbsp;cada&nbsp;equip&nbsp;des&nbsp;de&nbsp;1995.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;data&nbsp;(pd.DataFrame):&nbsp;DataFrame&nbsp;amb&nbsp;les&nbsp;columnes&nbsp;'HomeTeam',&nbsp;'AwayTeam',<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'points_home'&nbsp;i&nbsp;'points_away'.<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;tuple[pd.Series,&nbsp;pd.DataFrame]:&nbsp;Tupla&nbsp;amb&nbsp;(Series,&nbsp;DataFrame)&nbsp;dels&nbsp;punts<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;totals&nbsp;per&nbsp;equip,&nbsp;ordenats&nbsp;de&nbsp;més&nbsp;a&nbsp;menys.<br>
+&nbsp;<br>
+Raises:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ValueError:&nbsp;Si&nbsp;falten&nbsp;columnes&nbsp;necessàries&nbsp;al&nbsp;DataFrame.</span></dd></dl>
+ <dl><dt><a name="-guanyador_historic"><strong>guanyador_historic</strong></a>(df_total_points: pd.DataFrame) -&gt; str</dt><dd><span class="code">Retorna&nbsp;el&nbsp;nom&nbsp;de&nbsp;l'equip&nbsp;amb&nbsp;més&nbsp;punts&nbsp;acumulats&nbsp;històricament.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;df_total_points&nbsp;(pd.DataFrame):&nbsp;DataFrame&nbsp;amb&nbsp;columnes&nbsp;'Team'&nbsp;i&nbsp;'points'.<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;str:&nbsp;Nom&nbsp;de&nbsp;l'equip&nbsp;guanyador&nbsp;històric.<br>
+&nbsp;<br>
+Raises:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ValueError:&nbsp;Si&nbsp;el&nbsp;DataFrame&nbsp;no&nbsp;conté&nbsp;les&nbsp;columnes&nbsp;necessàries.</span></dd></dl>
+</td></tr></table>
+</body></html>
